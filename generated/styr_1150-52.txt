@@ -8,8 +8,9 @@ al4215ra-s
 ha4418li-s
 th8478ha-s
 jo2377no-s
+lu7744do-s
 li0251fa-s
-eb1822ni-s
+ir6586kr-s
 ax8872il-s
 in3886wi-s
 hu4075we-s
@@ -23,6 +24,7 @@ au7538be-s
 sa3072jo-s
 ol8132ma-s
 ma2273pe-s
+mi4180he-s
 al2706de-s
 ax4523sj-s
 la8560ma-s
@@ -35,6 +37,12 @@ ro2245th-s
 ly1222sj-s
 os0460li-s
 ha4300wi-s
+hu4075we-s
+iv4866sy-s
+ga3154gr-s
+el4150st-s
+ma4530fe-s
+am1726ba-s
 wi8748ah-s
 fi7345bo-s
 em6544wo-s
@@ -49,6 +57,7 @@ is0513be-s
 re7180sv-s
 be3268li-s
 gu5251he-s
+ma5142ka-s
 ch6367ka-s
 em8706sk-s
 ma1624or-s
